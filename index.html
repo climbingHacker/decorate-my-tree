@@ -9,29 +9,30 @@
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css?family=Darumadrop+One|Jua" rel="stylesheet">
 
-    <title>Decorate my Tree</title>
+    <title>Mikas Christmas Tree</title>
 </head>
 <dialog id="writeBox">
     <form id="form">
-        <h2>gimme gift >:]</h2>
+        <h2>write me a gift :]</h2>
 
-        <p>pick a gift:</p>
+        <p>pick a symbol:</p>
         <div id="picker">
             <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
             <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
             <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+            <label><input type="radio" name="gift" value="gift4.png"><img src="gift4.png" alt="Gift 4"></label>
         </div>
+        <div id="textform">
+            <label for="nameInput">your name</label><br>
+            <input id="nameInput" type="text" maxlength="30" required><br>
 
-        <label for="nameInput">your name</label>
-        <input id="nameInput" type="text" maxlength="30" required>
+            <label for="messageInput">your message</label><br>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea><br>
+        </div>
+        <p class="note">everyone who visits this page will be able to read your message</p>
 
-        <label for="messageInput">your message</label>
-        <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
-
-        <p class="note">everyone who visits this page can read your message :]</p>
-
-        <button type="submit">hang gift on tree :D</button>
-        <button type="button" id="formCancel" class="outline">cancel</button>
+        <button type="submit" id="formSubmit">hang your gift on tree :D</button>
+        <button type="button" id="formCancel" class="outline">cancel T-T</button>
     </form>
 </dialog>
 <dialog id="readBox">
@@ -42,14 +43,14 @@
 </dialog>
 
 <body>
-    <h1> GIFTS HOORAY :D</h1>
+    <h1> Mikas Christmas Tree</h1>
     <p id="count">0 gifts!</p>
     <p id="hint" hidden>tap the tree where you want your gift!</p>
     <div id="tree">
         <img id="treeImg" src="tree.png" alt="christmas tree">
     </div>
     <button id="hangButton">leave me a gift!</button>
-    <button id="cancelButton" class="outline" hidden>cancel :[</button>
+    <button id="cancelButton" class="outline" hidden>cancel T-T</button>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script src="script.js"></script>

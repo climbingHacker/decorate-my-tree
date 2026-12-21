@@ -18,6 +18,12 @@ body {
     padding: 5px 10px;
     border-radius: 10px;
 }
+#cancelButton {
+    font-family: "Jua";
+    font-size: min(18px);
+    padding: 5px 10px;
+    border-radius: 10px;
+}
 
 #tree {
     position: relative;
@@ -50,4 +56,69 @@ body {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+#picker input:checked + img {
+    border-color: blue;
+    background: #d7e8f7;
+}
+#form h2 {
+    font-family: 'Jua';
+}
+#textform {
+    text-align: left;
+}
+#textform label {
+    display: inline-block;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+#nameInput {
+    border: 2px solid blue;
+    border-radius: 10px;
+    cursor: text;
+}
+#messageInput {
+    border: 2px solid blue;
+    border-radius: 10px;
+    cursor: text;
+    width: 95%;
+    height: 5%;
+}
+
+#form .note {
+    font-size: 18px;
+    margin: 8px;
+}
+#formSubmit {
+    background-color: rgb(0, 255, 42);
+    border: none;
+    font-family: "Darumadrop One";
+    font-size: min(18px);
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+#formCancel {
+    font-family: "Jua";
+    font-size: min(18px);
+    padding: 5px 10px;
+    border-radius: 10px;
 }
