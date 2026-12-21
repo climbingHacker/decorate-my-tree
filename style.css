@@ -1,0 +1,53 @@
+h1 {
+    color: white;
+    font-size: 30px;
+}
+body {
+    background: #000737;
+    color: white;
+    text-align: center;
+    font-family: cursive;
+    font-size: min(18px);
+    padding: 16px;
+}
+#hangButton {
+    background-color: greenyellow;
+    border: none;
+    font-family: "Darumadrop One";
+    font-size: min(18px);
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImage {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+#tree.placing {
+    outline: 3px dashed gold;
+}
+.outline {
+    background: transparent;
+    color: inherit;
+}
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
